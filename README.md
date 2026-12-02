@@ -3,7 +3,7 @@
 Nudge is an Android platform for running scheduled office shuttles. It covers
 the full operation in a single app: riders buy passes and book seats, drivers
 run trips with a live manifest, and operators manage routes, pricing and
-payments from an admin console.
+payments from an admin console. 
 
 Built for small and mid-sized operators, it runs entirely on free-tier
 infrastructure and is designed to support 500–1,000 daily riders without
